@@ -7,6 +7,7 @@
 * `main.py` contains Python source code.
 * `player.py` contains Python source code.
 * `ui.py` contains Python source code.
+* `License.txt` is a text file which contains the license for the game.
 
 ## Major classes and methods
 * The `Board` class contains game logic behind the game.
