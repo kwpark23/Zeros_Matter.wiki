@@ -31,8 +31,13 @@
 
 1. Add an AI player to play against
 
-testing
+...
 
 2. Choose different themes 
+
+Change the colour palette by redefining the colour attributes in the initializer of the GUI class. 
+For example, changing `self.theme = (112, 174, 199)` to `self.theme = (128, 0, 128)` will make the 
+background purple. 
+
 3. Create a bigger game board
 4. Add animations
