@@ -25,4 +25,4 @@
 
 * The `Main` class  is where you run the game. 
     - run:
-    - restart:
+    - restart_flipsies:
