@@ -30,19 +30,18 @@
 ## How to extend our game
 
 1. Add an AI player to play against
-    - hi
-...
+    - You can add an AI player by importing modules from SerpentAI, which is an API that creates AI bots to any game.
+    - To learn more about it, click on this [link](https://github.com/SerpentAI/SerpentAI?utm_source=mybridge&utm_medium=blog&utm_campaign=read_more)
 
 2. Choose different themes 
-
-Change the colour palette by redefining the colour attributes in the initializer of the GUI class. 
-For example, changing `self.theme = (112, 174, 199)` to `self.theme = (128, 0, 128)` will make the 
-background purple. 
+    - Change the colour palette by redefining the colour attributes in the initializer of the GUI class. 
+    - For example, changing `self.theme = (112, 174, 199)` to `self.theme = (128, 0, 128)` will make the background purple. 
 
 3. Create a bigger game board
-
-Increase or decrease the size of the board in two steps:
-* Redefine `gui.board_size` as the new board size
-* Edit the board.bmp image to reflect the new size
+    - Increase or decrease the size of the board in two steps:
+        * Redefine `gui.board_size` as the new board size
+        * Edit the board.bmp image to reflect the new size
 
 4. Add animations
+    - You can animate stone flips from pygame modules
+    - To learn more about it, click on this [link](https://loctv.wordpress.com/2016/10/12/simple-animation-in-pygame/)
