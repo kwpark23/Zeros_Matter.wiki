@@ -29,9 +29,7 @@
 
 ## How to extend our game
 
-1. add an AI player to play against
-2. Different themes
-3. Three-players 
-4. bigger board size
-5. animations
-6. computer vs computer 
+1. Add an AI player to play against
+2. Choose different themes 
+3. Create a bigger game board
+4. Add animations
