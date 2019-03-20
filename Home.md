@@ -28,3 +28,10 @@
     - restart_flipsies: restarts Flipsies and displays a new, unfilled board.
 
 ## How to extend our game
+
+1. add an AI player to play against
+2. Different themes
+3. Three-players 
+4. bigger board size
+5. animations
+6. computer vs computer 
