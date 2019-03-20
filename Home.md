@@ -11,9 +11,9 @@
 
 ## Major classes and methods
 * The `Board` class contains game logic behind the game.
-    - lookup:
-    - flip:
-    - count_stones:
+    - lookup: returns possible positions to place stones
+    - flip: change colors of stones
+    - count_stones: 
 
 * The `Gui` class will help visualize the game. 
     - show_game:
