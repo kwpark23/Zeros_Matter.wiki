@@ -30,6 +30,9 @@
 ## How to extend our game
 
 1. Add an AI player to play against
+
+testing
+
 2. Choose different themes 
 3. Create a bigger game board
 4. Add animations
