@@ -10,7 +10,10 @@
 
 ## Major classes and methods
 * The `Board` class contains game logic behind the game.
-    -
+    -lookup
+    -flip
+    -count_stones 
+
 
 
 * The `Gui` class will help visualize the game. Since we will be using pygame to run our game, most of the pygame modules will be implemented in this class.  
