@@ -40,4 +40,8 @@ For example, changing `self.theme = (112, 174, 199)` to `self.theme = (128, 0, 1
 background purple. 
 
 3. Create a bigger game board
+
+Increase or decrease the size of the board in two steps:
+    - text
+
 4. Add animations
