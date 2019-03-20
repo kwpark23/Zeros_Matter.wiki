@@ -9,7 +9,8 @@
 * `ui.py` contains Python source code.
 
 ## Major classes and methods
-* The `Board` class contains game logic behind the game. We have to keep track of positions of black and white stones and determine where you can place the stones. Also, once the stones are places, we have to know how many stones to flip in certain directions. We will also keep track of the score so at the end of the game, a winner can be determined based on who has most stones on the board.
+* The `Board` class contains game logic behind the game.
+    -
 
 
 * The `Gui` class will help visualize the game. Since we will be using pygame to run our game, most of the pygame modules will be implemented in this class.  
