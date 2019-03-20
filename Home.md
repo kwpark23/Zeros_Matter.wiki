@@ -30,7 +30,7 @@
 ## How to extend our game
 
 1. Add an AI player to play against
-
+    - hi
 ...
 
 2. Choose different themes 
