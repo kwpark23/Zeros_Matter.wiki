@@ -10,9 +10,9 @@
 
 ## Major classes and methods
 * The `Board` class contains game logic behind the game.
-    -lookup
-    -flip
-    -count_stones 
+    *lookup
+    *flip
+    *count_stones 
 
 
 
