@@ -25,4 +25,4 @@
 
 * The `Main` class  is where you run the game. 
     - run:
-    - restart_flipsies:
+    - restart_flipsies: it restarts Flipsies and displays a new, unfilled board.
