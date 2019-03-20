@@ -15,7 +15,13 @@
     - count_stones:
 
 * The `Gui` class will help visualize the game. 
+    - show_game:
+    - get_mouse_input:
+    - show_score:
 
 * The `Player` class will implements players who will participate in the game and gets input from clicking mouse.
+    - get_move:
 
 * The `Main` class  is where you run the game. 
+    - run:
+    - restart:
