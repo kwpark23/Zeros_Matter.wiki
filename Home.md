@@ -42,6 +42,7 @@ background purple.
 3. Create a bigger game board
 
 Increase or decrease the size of the board in two steps:
-    - text
+* Redefine `gui.board_size` as the new board size
+* Edit the board.bmp image to reflect the new size
 
 4. Add animations
