@@ -16,13 +16,13 @@
     - count_stones: return number of white and black stones on board
 
 * The `Gui` class will help visualize the game. 
-    - show_game:
-    - get_mouse_input:
-    - show_score:
+    - show_game: initializes board with icons from image folder
+    - get_mouse_input: returns the location of mouse clicks
+    - show_score: returns the current score on the game screen
 
 * The `Player` class will implements players who will participate in the game and gets input from clicking mouse.
-    - get_move: calls a few functions to execute the move made by the player.
+    - get_move: returns the valid move made by current player
 
 * The `Main` class  is where you run the game. 
-    - run: uses an object, clock, to help track time and control the game's frame rate.
-    - restart_flipsies: restarts Flipsies and displays a new, unfilled board.
+    - run:
+    - restart_flipsies: it restarts Flipsies and displays a new, unfilled board.
