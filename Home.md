@@ -1,13 +1,13 @@
-# Welcome to Flipsies Documentation page.
+# Welcome to the Flipsies Wiki.
 
 ## Directory Structure
-* `images` contains all BMP files used in the game
+* `images` is a folder containing BMP files.
 * `board.py` contains Python source code.
 * `const.py` contains Python source code.
 * `main.py` contains Python source code.
 * `player.py` contains Python source code.
 * `ui.py` contains Python source code.
-* `License.txt` is a text file which contains the license for the game.
+* `License.txt` is a text file containing the game's license.
 
 ## Major classes and methods
 * The `Board` class contains game logic behind the game.
