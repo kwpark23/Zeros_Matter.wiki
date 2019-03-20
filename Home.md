@@ -21,7 +21,7 @@
     - show_score: returns the current score on the game screen
 
 * The `Player` class will implements players who will participate in the game and gets input from clicking mouse.
-    - get_move: returns the valid move made by current player
+    - get_move: returns the valid move made by current player.
 
 * The `Main` class  is where you run the game. 
     - run: uses an object, clock, to help track time and control the game's frame rate.
