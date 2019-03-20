@@ -15,4 +15,4 @@
 
 * The `Player` class will implements players who will participate in the game and gets input from clicking mouse.
 
-* The `Main` class  is where you run the game. Player can keep playing until they decide to terminate the game.
+* The `Main` class  is where you run the game. 
