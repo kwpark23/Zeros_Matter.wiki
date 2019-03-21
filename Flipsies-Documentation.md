@@ -9,29 +9,29 @@
 ## <a name="direct"></a>Directory Structure
 * `images` is a folder containing BMP files.
 * `board.py` contains Python source code.
-* `const.py` contains Python source code.
+* `const.py` contains Python source code. 
 * `main.py` contains Python source code.
 * `player.py` contains Python source code.
 * `ui.py` contains Python source code.
 * `License.txt` is a text file containing the game's license.
 
 ## <a name="major"></a>Major classes and methods
-* The `Board` class contains game logic behind the game.
+* The `Board` class contains the logic behind all gameplay.
     - lookup: returns possible positions to place stones
-    - flip: changes colors of stones
+    - flip: changes colours of stones from black to white (or vice versa)
     - count_stones: returns number of white and black stones on board
 
-* The `Gui` class will help visualize the game. 
+* The `Gui` class visualizes the game.
     - show_game: initializes board with icons from image folder
     - get_mouse_input: returns the location of mouse clicks
-    - show_score: returns the current score on the game screen
+    - show_score: updates the score displayed on the game screen
 
-* The `Player` class will implements players who will participate in the game and gets input from clicking mouse.
-    - get_move: returns the valid move made by current player
+* The `Player` class initializes players and gets input from mouse clicks.
+    - get_move: returns a valid move made by the current player
 
-* The `Main` class  is where you run the game. 
-    - run: uses an object, clock, to help track time and control the game's frame rate.
-    - restart_flipsies: restarts Flipsies and displays a new, unfilled board.
+* The `Main` class runs the game.
+    - run: uses an object (clock) to help track time and control the game's frame rate
+    - restart_flipsies: restarts Flipsies and displays a new, unfilled board
 
 ## <a name="extend"></a>How to extend our game
 
