@@ -15,7 +15,7 @@
 * `ui.py` contains Python source code.
 * `License.txt` is a text file containing the game's license.
 
-## Major classes and methods
+## <a name="major"></a>Major classes and methods
 * The `Board` class contains game logic behind the game.
     - lookup: returns possible positions to place stones
     - flip: changes colors of stones
@@ -33,7 +33,7 @@
     - run: uses an object, clock, to help track time and control the game's frame rate.
     - restart_flipsies: restarts Flipsies and displays a new, unfilled board.
 
-## How to extend our game
+## <a name="extend"></a>How to extend our game
 
 1. Add an AI player to play against
     - You can add an AI player by importing modules from SerpentAI, which is an API that creates AI bots to any game.
