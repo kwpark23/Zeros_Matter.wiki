@@ -1,5 +1,10 @@
 # Welcome to the Flipsies Wiki.
 
+## Navigation
+Directory structure
+Major classes and methods
+How to extend the game
+
 ## Directory Structure
 * `images` is a folder containing BMP files.
 * `board.py` contains Python source code.
