@@ -35,8 +35,7 @@
 
 ## <a name="extend"></a>How to extend the game
 
-These are four ideas on ways anyone can extend Flipsies. However, there are many more possibilities if
-given enough time. 
+These are four ways that anyone can extend Flipsies. However, there are many more possibilities if given enough time. 
 
 **Option 1: Choose different themes**
 - Change the colour palette by redefining the colour attributes in the `__init__` method of the GUI class 
