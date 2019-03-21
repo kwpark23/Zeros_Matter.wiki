@@ -38,13 +38,13 @@
 These are four ideas on ways anyone can extend Flipsies. However, there are many more possibilities if
 given enough time. 
 
-Option 1: Choose different themes 
-    - Change the colour palette by redefining the colour attributes in the `__init__` method of the GUI class 
-    - For example, changing `self.theme = (112, 174, 199)` to `self.theme = (128, 0, 128)` will make the background purple 
+Option 1: Choose different themes
+- Change the colour palette by redefining the colour attributes in the `__init__` method of the GUI class 
+- For example, changing `self.theme = (112, 174, 199)` to `self.theme = (128, 0, 128)` will make the background purple 
 
 Option 2: Add an AI player to play against
-    - You can add an AI player by importing modules from SerpentAI, which is an API that creates AI bots for any game.
-    - To learn more about SerpentAI, click on this [link](https://github.com/SerpentAI/SerpentAI?utm_source=mybridge&utm_medium=blog&utm_campaign=read_more)
+- You can add an AI player by importing modules from SerpentAI, which is an API that creates AI bots for any game.
+- To learn more about SerpentAI, click on this [link](https://github.com/SerpentAI/SerpentAI?utm_source=mybridge&utm_medium=blog&utm_campaign=read_more)
 
 Option 3: Change the size of the game board
     - Increase or decrease the size of the board in two steps:
