@@ -1,11 +1,12 @@
 # Welcome to the Flipsies Wiki.
 
 ## Navigation
-Directory structure
-Major classes and methods
-How to extend the game
+<a name="top"></a> 
+1. [Directory Structure](#direct) 
+2. [Major classes and methods](#major)
+3. [How to extend the game](#extend)
 
-## Directory Structure
+## <a name="direct"></a>Directory Structure
 * `images` is a folder containing BMP files.
 * `board.py` contains Python source code.
 * `const.py` contains Python source code.
