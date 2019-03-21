@@ -33,21 +33,24 @@
     - run: uses an object (clock) to help track time and control the game's frame rate
     - restart_flipsies: restarts Flipsies and displays a new, unfilled board
 
-## <a name="extend"></a>How to extend our game
+## <a name="extend"></a>How to extend the game
 
-1. Add an AI player to play against
-    - You can add an AI player by importing modules from SerpentAI, which is an API that creates AI bots to any game.
-    - To learn more about it, click on this [link](https://github.com/SerpentAI/SerpentAI?utm_source=mybridge&utm_medium=blog&utm_campaign=read_more)
+These are four ideas on ways anyone can extend Flipsies. However, there are many more possibilities if
+given enough time. 
 
-2. Choose different themes 
-    - Change the colour palette by redefining the colour attributes in the initializer of the GUI class. 
-    - For example, changing `self.theme = (112, 174, 199)` to `self.theme = (128, 0, 128)` will make the background purple. 
+Option 1: Choose different themes 
+    - Change the colour palette by redefining the colour attributes in the `__init__` method of the GUI class 
+    - For example, changing `self.theme = (112, 174, 199)` to `self.theme = (128, 0, 128)` will make the background purple 
 
-3. Create a bigger game board
+Option 2: Add an AI player to play against
+    - You can add an AI player by importing modules from SerpentAI, which is an API that creates AI bots for any game.
+    - To learn more about SerpentAI, click on this [link](https://github.com/SerpentAI/SerpentAI?utm_source=mybridge&utm_medium=blog&utm_campaign=read_more)
+
+Option 3: Change the size of the game board
     - Increase or decrease the size of the board in two steps:
-        * Redefine `gui.board_size` as the new board size
-        * Edit the board.bmp image to reflect the new size
+        * Redefine `gui.board_size` with the side length of the new board size measured in pixels 
+        * Edit the board.bmp image in Photoshop to reflect the new board size by adding squares
 
 4. Add animations
-    - You can animate stone flips from pygame modules
+    - You can animate stone flips using pygame modules
     - To learn more about it, click on this [link](https://loctv.wordpress.com/2016/10/12/simple-animation-in-pygame/)
