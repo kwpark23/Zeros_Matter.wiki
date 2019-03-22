@@ -50,6 +50,6 @@ These are four ways that anyone can extend Flipsies. However, there are many mor
     1. Redefine `gui.board_size` with the side length of the new board size measured in pixels 
     2. Edit the board.bmp image in Photoshop to reflect the new board size by adding squares
 
-**4. Add animations**
+**Option 4: Add animations**
 - You can animate stone flips using pygame modules
 - To learn more about it, click on this [link](https://loctv.wordpress.com/2016/10/12/simple-animation-in-pygame/)
